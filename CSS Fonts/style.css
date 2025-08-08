@@ -1,0 +1,45 @@
+h1 {
+    text-align: center;
+      font-family: 'Brush Script MT', cursive;
+      font-size: 2em;
+      color: #4b0082;
+      margin-bottom: 5px;
+}
+
+p {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+h3 {
+    text-align: center;
+}
+
+body {
+    background-color: #e6f0ff;
+    font-family: 'Segoe UI', sans-serif;
+    color: #1a1a2e;
+}
+
+.container1 {
+      background-color: #d1e7dd;
+      border: 2px solid #6c757d;
+      padding: 10px;
+      margin: auto;
+      width: 80%;
+      border-radius: 5px;
+}
+
+ th, td {
+      border: 1px solid #6a5acd;
+      padding: 12px;
+      text-align: center;
+    }
+
+th {
+      background-color: #6c63ff;
+      color: white;
+    }
+
